@@ -1,0 +1,21 @@
+Trip ID,Traveler Name,Trip Type (Air/Hotel/Car/Train),Origin,Destination,Departure Date,Return Date,Distance (km),Origin IATA,Destination IATA,Hotel Name,Hotel Nights,Car Type,Distance Driven (km)
+T-001,John Doe,Air,Delhi,Mumbai,2024-03-01,2024-03-03,1140,DEL,BOM,,,,
+T-002,Jane Smith,Air,Bangalore,London,2024-03-05,2024-03-12,8000,BLR,LHR,,,,
+T-003,Rahul Verma,Air,Hyderabad,Dubai,2024-03-10,2024-03-15,2550,HYD,DXB,,,,
+T-004,Alice Chang,Air,Chennai,Singapore,2024-03-15,2024-03-20,2900,MAA,SIN,,,,
+T-005,John Doe,Air,Delhi,Mumbai,2024-04-01,2024-04-03,,DEL,BOM,,,,
+T-006,Jane Smith,Air,Bangalore,London,2024-04-05,2024-04-12,,BLR,LHR,,,,
+T-007,Rahul Verma,Air,Hyderabad,Dubai,2024-04-10,2024-04-15,,HYD,DXB,,,,
+T-008,Bob Johnson,Air,Delhi,Unknown,2024-04-15,2024-04-18,,DEL,XYZ,,,,
+T-009,John Doe,Hotel,Mumbai,,2024-03-01,2024-03-03,,,,Taj Mahal Palace,2,,
+T-010,Jane Smith,Hotel,London,,2024-03-05,2024-03-12,,,,Hilton LHR,7,,
+T-011,Rahul Verma,Hotel,Dubai,,2024-03-10,2024-03-15,,,,JW Marriott Dubai,5,,
+T-012,Alice Chang,Hotel,Singapore,,2024-03-15,2024-03-20,,,,Marina Bay Sands,5,,
+T-013,John Doe,Hotel,Delhi,,2024-04-01,2024-04-03,,,,Oberoi Delhi,2,,
+T-014,Jane Smith,Hotel,London,,2024-04-05,2024-04-12,,,,The Ritz London,7,,
+T-015,John Doe,Car,Delhi,Agra,2024-03-01,2024-03-01,,,,,,Sedan,200
+T-016,Jane Smith,Car,Mumbai,Pune,2024-03-05,2024-03-05,,,,,,SUV,150
+T-017,Rahul Verma,Train,Bangalore,Mysore,2024-03-10,2024-03-10,,,,,,Express,140
+T-018,Alice Chang,Car,Hyderabad,Warangal,2024-03-15,2024-03-15,,,,,,Hatchback,150
+T-019,Jane Smith,Car,London,Oxford,2024-04-05,2024-04-05,,,,,,Electric,80
+T-020,Bob Johnson,Train,New York,Philadelphia,2024-04-15,2024-04-15,,,,,,Amtrak,180

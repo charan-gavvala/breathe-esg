@@ -1,0 +1,12 @@
+{
+  "build": {
+    "builder": "NIXPACKS",
+    "buildCommand": "npm --prefix frontend install && npm --prefix frontend run build && python manage.py collectstatic --noinput"
+  },
+  "deploy": {
+    "startCommand": "gunicorn breathe_esg.wsgi:application --bind 0.0.0.0:$PORT --log-file -",
+    "releaseCommand": "python manage.py migrate && python manage.py seed_demo",
+    "healthcheckPath": "/api/health/",
+    "restartPolicyType": "ON_FAILURE"
+  }
+}
